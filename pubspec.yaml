@@ -1,0 +1,8 @@
+name: edge_dart_event_bus_typed
+description: Lightweight synchronous/stream typed event dispatcher with clean disposal.
+version: 1.0.0
+homepage: https://tools.elnemer-ai.com/dev/
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dev_dependencies:
+  test: ^1.24.0
